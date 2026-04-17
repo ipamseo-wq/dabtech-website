@@ -353,16 +353,6 @@ margin-left: 50px;
   }
 }
 
-/* Services Section */
-.services {
-  background: #131313;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-}
-
 /*Services section*/
 
 .services {
